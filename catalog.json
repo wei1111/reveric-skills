@@ -1628,5 +1628,45 @@
       "可灵 Kling",
       "Veo"
     ]
+  },
+  {
+    "name": "ksr-director-plus",
+    "description": "KSR专业分镜调度：35条镜头原则、空间演算、表演工艺和调度转写。",
+    "when_to_use": "已有剧本或调度，需要生成或校验分镜、角色演出和机位方案。",
+    "url": "https://github.com/wei1111/reveric-skills/tree/main/skills/ksr-v2/ksr-director-plus",
+    "category": "分镜与提示词",
+    "tags": [
+      "导演分镜",
+      "调度",
+      "表演",
+      "空间连续性"
+    ]
+  },
+  {
+    "name": "ksrgpt",
+    "description": "KSR GPT生图统一入口：角色四宫格、场景九宫格/plate、正片与重绘稳固四层。",
+    "when_to_use": "需要编写角色或场景参考图、生图、重绘和修图提示词。",
+    "url": "https://github.com/wei1111/reveric-skills/tree/main/skills/ksr-v2/ksrgpt",
+    "category": "分镜与提示词",
+    "tags": [
+      "参考图",
+      "角色一致性",
+      "GPT Image",
+      "重绘"
+    ]
+  },
+  {
+    "name": "ksrsdv7",
+    "description": "KSR Seedance提示词：V8结构、密度预算、跨CLIP连续性、空间终审与句级修片。",
+    "when_to_use": "需要把剧本或调度转成视频提示词，或针对生成结果修复机位、演出与连续性。",
+    "url": "https://github.com/wei1111/reveric-skills/tree/main/skills/ksr-v2/ksrsdv7",
+    "category": "分镜与提示词",
+    "tags": [
+      "Seedance",
+      "分镜",
+      "提示词",
+      "连续性",
+      "修片"
+    ]
   }
 ]

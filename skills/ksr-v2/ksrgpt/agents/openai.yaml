@@ -1,0 +1,6 @@
+interface:
+  display_name: "KSRGPT"
+  short_description: "GPT生图提示词统一入口：角色四宫格+场景+正片稳固四层。"
+  default_prompt: "Use $ksrgpt to write this GPT image prompt. Characters (including animals) route to the 4-panel character sheet flow; scenes route to the 9-grid / scene plate flow; finals and redraws route to the stabilization four-layer with material, mood, and negative hygiene."
+policy:
+  allow_implicit_invocation: true

@@ -2,6 +2,9 @@
 
 为小说、短剧和视频创作收集可复用的 AI 技能。目录收录技能项目与提示词资源的来源链接，详细说明、使用示例和许可请查看原仓库。
 
+
+本仓库新增 [KSR Skills 2.0](skills/ksr-v2/)：三个独立技能、来源说明及跨客户端安装方法。
+
 ## 技能目录
 
 <!-- skills-table:start -->
@@ -133,6 +136,9 @@
 | <a href="https://github.com/VanGong1999/openwriting-skills/tree/main/ai-commerical-writing-skills/duanju/revise/revise-20">duanju-revise-20</a> | 按二十项清单审查短剧大纲或成稿，定位人物、悬念和单集结构的问题，给出具体到集或场的修改建议。 | 短剧编剧 | 审稿、改稿、剧本结构 |
 | <a href="https://github.com/looplj/reveric-skills/tree/main/skills/ksr">ksr</a> | 把短剧或短片段落拆成分镜，编写角色和场景参考图、Midjourney 构图初稿及 Seedance 视频提示词。 | 分镜与提示词 | 导演分镜、参考图、Midjourney、Seedance |
 | <a href="https://github.com/zhouwei713/facial-expression-prompting">facial-expression-prompting</a> | 把一句模糊的人物情绪写成有动机、微表情递进、镜头和声音配合的完整视频提示词。 | 分镜与提示词 | 提示词、表演、微表情、Seedance、Sora、可灵 Kling、Veo |
+| <a href="https://github.com/wei1111/reveric-skills/tree/main/skills/ksr-v2/ksr-director-plus">ksr-director-plus</a> | KSR专业分镜调度：35条镜头原则、空间演算、表演工艺和调度转写。 | 分镜与提示词 | 导演分镜、调度、表演、空间连续性 |
+| <a href="https://github.com/wei1111/reveric-skills/tree/main/skills/ksr-v2/ksrgpt">ksrgpt</a> | KSR GPT生图统一入口：角色四宫格、场景九宫格/plate、正片与重绘稳固四层。 | 分镜与提示词 | 参考图、角色一致性、GPT Image、重绘 |
+| <a href="https://github.com/wei1111/reveric-skills/tree/main/skills/ksr-v2/ksrsdv7">ksrsdv7</a> | KSR Seedance提示词：V8结构、密度预算、跨CLIP连续性、空间终审与句级修片。 | 分镜与提示词 | Seedance、分镜、提示词、连续性、修片 |
 
 <!-- skills-table:end -->
 
